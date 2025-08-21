@@ -1,0 +1,194 @@
+[2025-08-20 19:53:55] INFO  ParaBankTestingBoth - Launching browser: Chrome with URL: https://parabank.parasoft.com/
+[2025-08-20 19:54:17] INFO  ParaBankTestingBoth - Browser launched successfully and navigated to https://parabank.parasoft.com/
+[2025-08-20 19:54:20] INFO  ParaBankTestingBoth - Starting registration test for username: joji
+[2025-08-20 19:54:46] INFO  ParaBankTestingBoth - Registration successful for username: joji
+[2025-08-20 19:54:48] INFO  ParaBankTestingBoth - Starting registration test for username: arun
+[2025-08-20 19:55:05] INFO  ParaBankTestingBoth - Registration successful for username: arun
+[2025-08-20 19:55:07] INFO  ParaBankTestingBoth - Attempting login for user: joji
+[2025-08-20 19:55:13] INFO  ParaBankTestingBoth - Login successful for user: joji
+[2025-08-20 19:55:14] INFO  ParaBankTestingBoth - Attempting login for user: arun
+[2025-08-20 19:55:18] INFO  ParaBankTestingBoth - Login successful for user: arun
+[2025-08-20 19:55:23] INFO  ParaBankTestingBoth - Browser closed and WebDriver quit successfully
+[2025-08-20 20:02:00] INFO  ParaBankTestingBoth - Launching browser: Chrome with URL: https://parabank.parasoft.com/
+[2025-08-20 20:02:13] INFO  ParaBankTestingBoth - Browser launched successfully and navigated to https://parabank.parasoft.com/
+[2025-08-20 20:02:16] INFO  ParaBankTestingBoth - Starting registration test for username: joji
+[2025-08-20 20:02:23] WARN  ParaBankTestingBoth - Registration failed for username: joji (already exists)
+[2025-08-20 20:02:23] INFO  ParaBankTestingBoth - Starting registration test for username: arun
+[2025-08-20 20:02:32] WARN  ParaBankTestingBoth - Registration failed for username: arun (already exists)
+[2025-08-20 20:02:32] INFO  ParaBankTestingBoth - Attempting login for user: joji
+[2025-08-20 20:02:36] INFO  ParaBankTestingBoth - Login successful for user: joji
+[2025-08-20 20:02:37] INFO  ParaBankTestingBoth - Attempting login for user: arun
+[2025-08-20 20:02:41] INFO  ParaBankTestingBoth - Login successful for user: arun
+[2025-08-20 20:02:43] INFO  ParaBankTestingBoth - Browser closed and WebDriver quit successfully
+[2025-08-20 20:29:39] INFO  ParaBankTestingBoth - Launching browser: Chrome with URL: https://parabank.parasoft.com/
+[2025-08-20 20:29:51] INFO  ParaBankTestingBoth - Browser launched successfully and navigated to https://parabank.parasoft.com/
+[2025-08-20 20:29:51] INFO  ParaBankTestingBoth - Starting registration test for username: joji
+[2025-08-20 20:29:59] WARN  ParaBankTestingBoth - Registration failed for username: joji (already exists)
+[2025-08-20 20:29:59] INFO  ParaBankTestingBoth - Starting registration test for username: arun
+[2025-08-20 20:30:05] WARN  ParaBankTestingBoth - Registration failed for username: arun (already exists)
+[2025-08-20 20:30:05] INFO  ParaBankTestingBoth - Attempting login for user: joji
+[2025-08-20 20:30:12] INFO  ParaBankTestingBoth - Login successful for user: joji
+[2025-08-20 20:30:14] INFO  ParaBankTestingBoth - Attempting login for user: arun
+[2025-08-20 20:30:20] INFO  ParaBankTestingBoth - Login successful for user: arun
+[2025-08-20 20:30:30] INFO  ParaBankTestingBoth - Browser closed and WebDriver quit successfully
+[2025-08-20 22:18:15] INFO  ParaBankTestingBoth - Launching browser: Chrome with URL: https://parabank.parasoft.com/
+[2025-08-20 22:19:14] INFO  ParaBankTestingBoth - Browser launched successfully and navigated to https://parabank.parasoft.com/
+[2025-08-20 22:19:14] INFO  ParaBankTestingBoth - Starting registration test for username: joji
+[2025-08-20 22:19:34] INFO  ParaBankTestingBoth - Registration successful for username: joji
+[2025-08-20 22:19:36] INFO  ParaBankTestingBoth - Starting registration test for username: arun
+[2025-08-20 22:20:00] INFO  ParaBankTestingBoth - Attempting login for user: joji
+[2025-08-20 22:20:12] INFO  ParaBankTestingBoth - Attempting login for user: arun
+[2025-08-20 22:20:24] INFO  ParaBankTestingBoth - Browser closed and WebDriver quit successfully
+[2025-08-20 22:46:15] INFO  ParaBankTestingBoth - Launching browser: Chrome with URL: https://parabank.parasoft.com/
+[2025-08-20 22:47:26] INFO  ParaBankTestingBoth - Browser launched successfully and navigated to https://parabank.parasoft.com/
+[2025-08-20 22:47:27] INFO  ParaBankTestingBoth - Starting registration test for username: joji
+[2025-08-20 22:47:40] INFO  ParaBankTestingBoth - Registration successful for username: joji
+[2025-08-20 22:47:41] INFO  ParaBankTestingBoth - Starting registration test for username: arun
+[2025-08-20 22:47:54] INFO  ParaBankTestingBoth - Registration successful for username: arun
+[2025-08-20 22:47:55] INFO  ParaBankTestingBoth - Attempting login for user: joji
+[2025-08-20 22:48:07] ERROR ParaBankTestingBoth - Login failed for user: joji
+[2025-08-20 22:48:07] INFO  ParaBankTestingBoth - Attempting login for user: arun
+[2025-08-20 22:48:19] ERROR ParaBankTestingBoth - Login failed for user: arun
+[2025-08-20 22:48:20] INFO  ParaBankTestingBoth - Browser closed and WebDriver quit successfully
+[2025-08-21 12:19:27] INFO  ParaBankTestingBoth - Launching browser: Chrome with URL: https://parabank.parasoft.com/
+[2025-08-21 12:20:23] INFO  ParaBankTestingBoth - Browser launched successfully and navigated to https://parabank.parasoft.com/
+[2025-08-21 12:20:25] INFO  ParaBankTestingBoth - Starting registration test for username: SaiSundar101
+[2025-08-21 12:20:39] INFO  ParaBankTestingBoth - Registration successful for username: SaiSundar101
+[2025-08-21 12:20:40] INFO  ParaBankTestingBoth - Starting registration test for username: Ghosh102
+[2025-08-21 12:20:54] INFO  ParaBankTestingBoth - Registration successful for username: Ghosh102
+[2025-08-21 12:20:56] INFO  ParaBankTestingBoth - Starting registration test for username: Abhas103
+[2025-08-21 12:21:09] INFO  ParaBankTestingBoth - Registration successful for username: Abhas103
+[2025-08-21 12:21:11] INFO  ParaBankTestingBoth - Starting registration test for username: Bhagya104
+[2025-08-21 12:21:24] INFO  ParaBankTestingBoth - Registration successful for username: Bhagya104
+[2025-08-21 12:21:26] INFO  ParaBankTestingBoth - Attempting login for user: SaiSundar101
+[2025-08-21 12:21:29] INFO  ParaBankTestingBoth - Login successful for user: SaiSundar101
+[2025-08-21 12:21:30] INFO  ParaBankTestingBoth - Attempting login for user: Ghosh102
+[2025-08-21 12:21:32] INFO  ParaBankTestingBoth - Login successful for user: Ghosh102
+[2025-08-21 12:21:33] INFO  ParaBankTestingBoth - Attempting login for user: Abhas103
+[2025-08-21 12:21:36] INFO  ParaBankTestingBoth - Login successful for user: Abhas103
+[2025-08-21 12:21:37] INFO  ParaBankTestingBoth - Attempting login for user: Bhagya104
+[2025-08-21 12:21:39] INFO  ParaBankTestingBoth - Login successful for user: Bhagya104
+[2025-08-21 12:21:40] INFO  ParaBankTestingBoth - Browser closed and WebDriver quit successfully
+[2025-08-21 13:03:11] INFO  ParaBankTestingBoth - Launching browser: Chrome with URL: https://parabank.parasoft.com/
+[2025-08-21 13:03:26] INFO  ParaBankTestingBoth - Browser launched successfully and navigated to https://parabank.parasoft.com/
+[2025-08-21 13:06:31] INFO  ParaBankTestingBoth - Launching browser: Chrome with URL: https://parabank.parasoft.com/
+[2025-08-21 13:06:40] INFO  ParaBankTestingBoth - Browser launched successfully and navigated to https://parabank.parasoft.com/
+[2025-08-21 13:06:43] INFO  ParaBankTestingBoth - Starting registration test for username: SaiSundar101
+[2025-08-21 13:06:58] INFO  ParaBankTestingBoth - Registration successful for username: SaiSundar101
+[2025-08-21 13:06:59] INFO  ParaBankTestingBoth - Starting registration test for username: Ghosh102
+[2025-08-21 13:07:46] INFO  ParaBankTestingBoth - Launching browser: Chrome with URL: https://parabank.parasoft.com/
+[2025-08-21 13:07:59] INFO  ParaBankTestingBoth - Browser launched successfully and navigated to https://parabank.parasoft.com/
+[2025-08-21 13:08:06] INFO  ParaBankTestingBoth - Starting registration test for username: SaiSundar101
+[2025-08-21 13:08:21] WARN  ParaBankTestingBoth - Registration failed for username: SaiSundar101 (already exists)
+[2025-08-21 13:08:22] INFO  ParaBankTestingBoth - Starting registration test for username: Ghosh102
+[2025-08-21 13:08:46] INFO  ParaBankTestingBoth - Registration successful for username: Ghosh102
+[2025-08-21 13:08:48] INFO  ParaBankTestingBoth - Starting registration test for username: Abhas103
+[2025-08-21 13:09:09] INFO  ParaBankTestingBoth - Registration successful for username: Abhas103
+[2025-08-21 13:09:11] INFO  ParaBankTestingBoth - Starting registration test for username: Bhagya104
+[2025-08-21 13:09:27] INFO  ParaBankTestingBoth - Registration successful for username: Bhagya104
+[2025-08-21 13:09:28] INFO  ParaBankTestingBoth - Attempting login for user: SaiSundar101
+[2025-08-21 13:09:30] INFO  ParaBankTestingBoth - Login successful for user: SaiSundar101
+[2025-08-21 13:09:31] INFO  ParaBankTestingBoth - Attempting login for user: Ghosh102
+[2025-08-21 13:09:34] INFO  ParaBankTestingBoth - Login successful for user: Ghosh102
+[2025-08-21 13:09:35] INFO  ParaBankTestingBoth - Attempting login for user: Abhas103
+[2025-08-21 13:09:39] INFO  ParaBankTestingBoth - Login successful for user: Abhas103
+[2025-08-21 13:09:41] INFO  ParaBankTestingBoth - Attempting login for user: Bhagya104
+[2025-08-21 13:09:44] INFO  ParaBankTestingBoth - Login successful for user: Bhagya104
+[2025-08-21 13:09:48] INFO  ParaBankTestingBoth - Browser closed and WebDriver quit successfully
+[2025-08-21 13:12:30] INFO  ParaBankTestingBoth - Launching browser: Chrome with URL: https://parabank.parasoft.com/
+[2025-08-21 13:12:44] INFO  ParaBankTestingBoth - Browser launched successfully and navigated to https://parabank.parasoft.com/
+[2025-08-21 13:12:49] INFO  ParaBankTestingBoth - Starting registration test for username: SaiSundar101
+[2025-08-21 13:13:14] INFO  ParaBankTestingBoth - Registration successful for username: SaiSundar101
+[2025-08-21 13:13:16] INFO  ParaBankTestingBoth - Starting registration test for username: Ghosh102
+[2025-08-21 13:13:34] INFO  ParaBankTestingBoth - Registration successful for username: Ghosh102
+[2025-08-21 13:13:34] INFO  ParaBankTestingBoth - Starting registration test for username: Abhas103
+[2025-08-21 13:13:57] INFO  ParaBankTestingBoth - Registration successful for username: Abhas103
+[2025-08-21 13:13:59] INFO  ParaBankTestingBoth - Starting registration test for username: Bhagya104
+[2025-08-21 13:14:17] INFO  ParaBankTestingBoth - Registration successful for username: Bhagya104
+[2025-08-21 13:14:18] INFO  ParaBankTestingBoth - Attempting login for user: SaiSundar101
+[2025-08-21 13:14:30] ERROR ParaBankTestingBoth - Login failed for user: SaiSundar101
+[2025-08-21 13:14:30] INFO  ParaBankTestingBoth - Attempting login for user: Ghosh102
+[2025-08-21 13:14:44] ERROR ParaBankTestingBoth - Login failed for user: Ghosh102
+[2025-08-21 13:14:45] INFO  ParaBankTestingBoth - Attempting login for user: Abhas103
+[2025-08-21 13:14:48] INFO  ParaBankTestingBoth - Login successful for user: Abhas103
+[2025-08-21 13:14:48] INFO  ParaBankTestingBoth - Attempting login for user: Bhagya104
+[2025-08-21 13:14:51] INFO  ParaBankTestingBoth - Login successful for user: Bhagya104
+[2025-08-21 13:14:54] INFO  ParaBankTestingBoth - Browser closed and WebDriver quit successfully
+[2025-08-21 13:19:01] INFO  ParaBankTestingBoth - Launching browser: Chrome with URL: https://parabank.parasoft.com/
+[2025-08-21 13:19:23] INFO  ParaBankTestingBoth - Browser launched successfully and navigated to https://parabank.parasoft.com/
+[2025-08-21 13:19:29] INFO  ParaBankTestingBoth - Starting registration test for username: SaiSundar101
+[2025-08-21 13:19:54] INFO  ParaBankTestingBoth - Registration successful for username: SaiSundar101
+[2025-08-21 13:19:56] INFO  ParaBankTestingBoth - Starting registration test for username: Ghosh102
+[2025-08-21 13:20:16] INFO  ParaBankTestingBoth - Registration successful for username: Ghosh102
+[2025-08-21 13:20:17] INFO  ParaBankTestingBoth - Starting registration test for username: Abhas103
+[2025-08-21 13:20:25] WARN  ParaBankTestingBoth - Registration failed for username: Abhas103 (already exists)
+[2025-08-21 13:20:25] INFO  ParaBankTestingBoth - Starting registration test for username: Bhagya104
+[2025-08-21 13:20:33] WARN  ParaBankTestingBoth - Registration failed for username: Bhagya104 (already exists)
+[2025-08-21 13:20:34] INFO  ParaBankTestingBoth - Attempting login for user: SaiSundar101
+[2025-08-21 13:20:38] INFO  ParaBankTestingBoth - Login successful for user: SaiSundar101
+[2025-08-21 13:20:39] INFO  ParaBankTestingBoth - Attempting login for user: Ghosh102
+[2025-08-21 13:20:43] INFO  ParaBankTestingBoth - Login successful for user: Ghosh102
+[2025-08-21 13:20:44] INFO  ParaBankTestingBoth - Attempting login for user: Abhas103
+[2025-08-21 13:20:48] INFO  ParaBankTestingBoth - Login successful for user: Abhas103
+[2025-08-21 13:20:49] INFO  ParaBankTestingBoth - Attempting login for user: Bhagya104
+[2025-08-21 13:20:52] INFO  ParaBankTestingBoth - Login successful for user: Bhagya104
+[2025-08-21 13:20:57] INFO  ParaBankTestingBoth - Browser closed and WebDriver quit successfully
+[2025-08-21 13:22:52] INFO  ParaBankTestingBoth - Launching browser: Chrome with URL: https://parabank.parasoft.com/
+[2025-08-21 13:23:28] INFO  ParaBankTestingBoth - Browser launched successfully and navigated to https://parabank.parasoft.com/
+[2025-08-21 13:23:33] INFO  ParaBankTestingBoth - Starting registration test for username: SaiSundar101
+[2025-08-21 13:23:44] WARN  ParaBankTestingBoth - Registration failed for username: SaiSundar101 (already exists)
+[2025-08-21 13:23:44] INFO  ParaBankTestingBoth - Starting registration test for username: Ghosh102
+[2025-08-21 13:23:57] WARN  ParaBankTestingBoth - Registration failed for username: Ghosh102 (already exists)
+[2025-08-21 13:23:57] INFO  ParaBankTestingBoth - Starting registration test for username: Abhas103
+[2025-08-21 13:24:11] WARN  ParaBankTestingBoth - Registration failed for username: Abhas103 (already exists)
+[2025-08-21 13:24:11] INFO  ParaBankTestingBoth - Starting registration test for username: Bhagya104
+[2025-08-21 13:24:22] WARN  ParaBankTestingBoth - Registration failed for username: Bhagya104 (already exists)
+[2025-08-21 13:24:23] INFO  ParaBankTestingBoth - Attempting login for user: SaiSundar101
+[2025-08-21 13:24:27] INFO  ParaBankTestingBoth - Login successful for user: SaiSundar101
+[2025-08-21 13:24:27] INFO  ParaBankTestingBoth - Login successful for password: sai@123
+[2025-08-21 13:24:29] INFO  ParaBankTestingBoth - Attempting login for user: Ghosh102
+[2025-08-21 13:24:32] INFO  ParaBankTestingBoth - Login successful for user: Ghosh102
+[2025-08-21 13:24:32] INFO  ParaBankTestingBoth - Login successful for password: prabal@123
+[2025-08-21 13:24:33] INFO  ParaBankTestingBoth - Attempting login for user: Abhas103
+[2025-08-21 13:24:36] INFO  ParaBankTestingBoth - Login successful for user: Abhas103
+[2025-08-21 13:24:36] INFO  ParaBankTestingBoth - Login successful for password: abhas@123
+[2025-08-21 13:24:37] INFO  ParaBankTestingBoth - Attempting login for user: Bhagya104
+[2025-08-21 13:24:41] INFO  ParaBankTestingBoth - Login successful for user: Bhagya104
+[2025-08-21 13:24:41] INFO  ParaBankTestingBoth - Login successful for password: bhagya@123
+[2025-08-21 13:24:44] INFO  ParaBankTestingBoth - Browser closed and WebDriver quit successfully
+[2025-08-21 13:30:00] INFO  ParaBankTestingBoth - Launching browser: Chrome with URL: https://parabank.parasoft.com/
+[2025-08-21 13:30:20] INFO  ParaBankTestingBoth - Browser launched successfully and navigated to https://parabank.parasoft.com/
+[2025-08-21 13:30:28] INFO  ParaBankTestingBoth - Starting registration test for username: SaiSundar101
+[2025-08-21 13:30:42] WARN  ParaBankTestingBoth - Registration failed for username: SaiSundar101 (already exists)
+[2025-08-21 13:30:43] INFO  ParaBankTestingBoth - Starting registration test for username: Ghosh102
+[2025-08-21 13:30:59] WARN  ParaBankTestingBoth - Registration failed for username: Ghosh102 (already exists)
+[2025-08-21 13:30:59] INFO  ParaBankTestingBoth - Starting registration test for username: Abhas103
+[2025-08-21 13:31:13] WARN  ParaBankTestingBoth - Registration failed for username: Abhas103 (already exists)
+[2025-08-21 13:31:13] INFO  ParaBankTestingBoth - Starting registration test for username: Bhagya104
+[2025-08-21 13:31:22] WARN  ParaBankTestingBoth - Registration failed for username: Bhagya104 (already exists)
+[2025-08-21 13:31:23] INFO  ParaBankTestingBoth - Attempting login for user: Abhas103
+[2025-08-21 13:31:23] INFO  ParaBankTestingBoth - Attempting login for user: SaiSundar101
+[2025-08-21 13:31:23] INFO  ParaBankTestingBoth - Attempting login for user: Ghosh102
+[2025-08-21 13:31:23] INFO  ParaBankTestingBoth - Attempting login for user: Bhagya104
+[2025-08-21 13:31:42] ERROR ParaBankTestingBoth - Login failed for user: Abhas103
+[2025-08-21 13:31:44] INFO  ParaBankTestingBoth - Browser closed and WebDriver quit successfully
+[2025-08-21 13:34:07] INFO  ParaBankTestingBoth - Launching browser: Chrome with URL: https://parabank.parasoft.com/
+[2025-08-21 13:34:25] INFO  ParaBankTestingBoth - Browser launched successfully and navigated to https://parabank.parasoft.com/
+[2025-08-21 13:34:36] INFO  ParaBankTestingBoth - Starting registration test for username: Abhas103
+[2025-08-21 13:34:36] INFO  ParaBankTestingBoth - Starting registration test for username: Bhagya104
+[2025-08-21 13:34:36] INFO  ParaBankTestingBoth - Starting registration test for username: Ghosh102
+[2025-08-21 13:34:36] INFO  ParaBankTestingBoth - Starting registration test for username: SaiSundar101
+[2025-08-21 13:34:57] WARN  ParaBankTestingBoth - Registration failed for username: Ghosh102 (already exists)
+[2025-08-21 13:34:58] INFO  ParaBankTestingBoth - Attempting login for user: SaiSundar101
+[2025-08-21 13:35:04] INFO  ParaBankTestingBoth - Login successful for user: SaiSundar101
+[2025-08-21 13:35:04] INFO  ParaBankTestingBoth - Login successful for password: sai@123
+[2025-08-21 13:35:06] INFO  ParaBankTestingBoth - Attempting login for user: Ghosh102
+[2025-08-21 13:35:11] INFO  ParaBankTestingBoth - Login successful for user: Ghosh102
+[2025-08-21 13:35:11] INFO  ParaBankTestingBoth - Login successful for password: prabal@123
+[2025-08-21 13:35:14] INFO  ParaBankTestingBoth - Attempting login for user: Abhas103
+[2025-08-21 13:35:19] INFO  ParaBankTestingBoth - Login successful for user: Abhas103
+[2025-08-21 13:35:19] INFO  ParaBankTestingBoth - Login successful for password: abhas@123
+[2025-08-21 13:35:20] INFO  ParaBankTestingBoth - Attempting login for user: Bhagya104
+[2025-08-21 13:35:24] INFO  ParaBankTestingBoth - Login successful for user: Bhagya104
+[2025-08-21 13:35:24] INFO  ParaBankTestingBoth - Login successful for password: bhagya@123
+[2025-08-21 13:35:33] INFO  ParaBankTestingBoth - Browser closed and WebDriver quit successfully

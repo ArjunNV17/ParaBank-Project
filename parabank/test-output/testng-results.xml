@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="9" passed="5" failed="3" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-21T13:34:05 IST" name="Suite" finished-at="2025-08-21T13:35:33 IST" duration-ms="87733">
+    <groups>
+      <group name="regression">
+        <method signature="ParaBankTestingBoth.RegisterNewUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:tests.ParaBankTestingBoth@350ec41e]" name="RegisterNewUser" class="tests.ParaBankTestingBoth"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="ParaBankTestingBoth.Login(java.lang.String,java.lang.String)[pri:2, instance:tests.ParaBankTestingBoth@350ec41e]" name="Login" class="tests.ParaBankTestingBoth"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2025-08-21T13:34:05 IST" name="Smoke Tests" finished-at="2025-08-21T13:35:33 IST" duration-ms="87733">
+      <class name="tests.ParaBankTestingBoth">
+        <test-method is-config="true" signature="LaunchBrowser(java.lang.String,java.lang.String)[pri:0, instance:tests.ParaBankTestingBoth@350ec41e]" started-at="2025-08-21T13:34:07 IST" name="LaunchBrowser" finished-at="2025-08-21T13:34:25 IST" duration-ms="18445" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://parabank.parasoft.com/]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="RegisterNewUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:tests.ParaBankTestingBoth@350ec41e]" started-at="2025-08-21T13:34:36 IST" name="RegisterNewUser" data-provider="registerData" finished-at="2025-08-21T13:34:44 IST" duration-ms="8405" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Sai1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Mallavarapu]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Kandukur Street]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Kandukur]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[AP]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[523105]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[9876543210]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[123456789]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[SaiSundar101]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[sai@123]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.StaleElementReferenceException">
+            <message>
+              <![CDATA[stale element reference: stale element not found
+  (Session info: chrome=139.0.7258.129)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f5050ff9ef9fe1ed6c663b09c68b00df, clickElement {id=f.FB60F51FFEBCB745A00F41E4921E3C2A.d.DEFBD239810EDFD09CF4056AB8C329F9.e.171}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.129, chrome: {chromedriverVersion: 139.0.7258.138 (884e54ea8d4..., userDataDir: C:\Users\arjun\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53188}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53188/devtoo..., se:cdpVersion: 139.0.7258.129, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f5050ff9ef9fe1ed6c663b09c68b00df)] -> xpath: //a[@href='register.htm']]
+Session ID: f5050ff9ef9fe1ed6c663b09c68b00df]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: chrome=139.0.7258.129)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f5050ff9ef9fe1ed6c663b09c68b00df, clickElement {id=f.FB60F51FFEBCB745A00F41E4921E3C2A.d.DEFBD239810EDFD09CF4056AB8C329F9.e.171}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.129, chrome: {chromedriverVersion: 139.0.7258.138 (884e54ea8d4..., userDataDir: C:\Users\arjun\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53188}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53188/devtoo..., se:cdpVersion: 139.0.7258.129, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f5050ff9ef9fe1ed6c663b09c68b00df)] -> xpath: //a[@href='register.htm']]
+Session ID: f5050ff9ef9fe1ed6c663b09c68b00df
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at tests.ParaBankTestingBoth.RegisterNewUser(ParaBankTestingBoth.java:68)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:81)
+at org.testng.internal.thread.Async$AsyncTask.run(Async.java:34)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.StaleElementReferenceException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegisterNewUser -->
+        <test-method signature="RegisterNewUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:tests.ParaBankTestingBoth@350ec41e]" started-at="2025-08-21T13:34:36 IST" name="RegisterNewUser" data-provider="registerData" finished-at="2025-08-21T13:34:44 IST" duration-ms="8405" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Abhas3]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Mittal]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Shastri Nagar]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Meerut]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[UP]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[250004.0]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[9.758302001E9]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[1.59753462E8]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[Abhas103]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[abhas@123]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.StaleElementReferenceException">
+            <message>
+              <![CDATA[stale element reference: stale element not found
+  (Session info: chrome=139.0.7258.129)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f5050ff9ef9fe1ed6c663b09c68b00df, clickElement {id=f.FB60F51FFEBCB745A00F41E4921E3C2A.d.DEFBD239810EDFD09CF4056AB8C329F9.e.171}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.129, chrome: {chromedriverVersion: 139.0.7258.138 (884e54ea8d4..., userDataDir: C:\Users\arjun\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53188}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53188/devtoo..., se:cdpVersion: 139.0.7258.129, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f5050ff9ef9fe1ed6c663b09c68b00df)] -> xpath: //a[@href='register.htm']]
+Session ID: f5050ff9ef9fe1ed6c663b09c68b00df]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: chrome=139.0.7258.129)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f5050ff9ef9fe1ed6c663b09c68b00df, clickElement {id=f.FB60F51FFEBCB745A00F41E4921E3C2A.d.DEFBD239810EDFD09CF4056AB8C329F9.e.171}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.129, chrome: {chromedriverVersion: 139.0.7258.138 (884e54ea8d4..., userDataDir: C:\Users\arjun\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53188}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53188/devtoo..., se:cdpVersion: 139.0.7258.129, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f5050ff9ef9fe1ed6c663b09c68b00df)] -> xpath: //a[@href='register.htm']]
+Session ID: f5050ff9ef9fe1ed6c663b09c68b00df
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at tests.ParaBankTestingBoth.RegisterNewUser(ParaBankTestingBoth.java:68)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:81)
+at org.testng.internal.thread.Async$AsyncTask.run(Async.java:34)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.StaleElementReferenceException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegisterNewUser -->
+        <test-method signature="RegisterNewUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:tests.ParaBankTestingBoth@350ec41e]" started-at="2025-08-21T13:34:36 IST" name="RegisterNewUser" data-provider="registerData" finished-at="2025-08-21T13:34:44 IST" duration-ms="8417" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Bhagya4]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Shri]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Nehru Nagar]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Nashik]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[MH]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[122333.0]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[7.894561237E9]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[4.57891231E8]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[Bhagya104]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[bhagya@123]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.StaleElementReferenceException">
+            <message>
+              <![CDATA[stale element reference: stale element not found
+  (Session info: chrome=139.0.7258.129)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f5050ff9ef9fe1ed6c663b09c68b00df, clickElement {id=f.FB60F51FFEBCB745A00F41E4921E3C2A.d.DEFBD239810EDFD09CF4056AB8C329F9.e.171}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.129, chrome: {chromedriverVersion: 139.0.7258.138 (884e54ea8d4..., userDataDir: C:\Users\arjun\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53188}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53188/devtoo..., se:cdpVersion: 139.0.7258.129, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f5050ff9ef9fe1ed6c663b09c68b00df)] -> xpath: //a[@href='register.htm']]
+Session ID: f5050ff9ef9fe1ed6c663b09c68b00df]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: chrome=139.0.7258.129)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f5050ff9ef9fe1ed6c663b09c68b00df, clickElement {id=f.FB60F51FFEBCB745A00F41E4921E3C2A.d.DEFBD239810EDFD09CF4056AB8C329F9.e.171}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.129, chrome: {chromedriverVersion: 139.0.7258.138 (884e54ea8d4..., userDataDir: C:\Users\arjun\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53188}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53188/devtoo..., se:cdpVersion: 139.0.7258.129, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f5050ff9ef9fe1ed6c663b09c68b00df)] -> xpath: //a[@href='register.htm']]
+Session ID: f5050ff9ef9fe1ed6c663b09c68b00df
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at tests.ParaBankTestingBoth.RegisterNewUser(ParaBankTestingBoth.java:68)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:81)
+at org.testng.internal.thread.Async$AsyncTask.run(Async.java:34)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.StaleElementReferenceException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegisterNewUser -->
+        <test-method signature="RegisterNewUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:tests.ParaBankTestingBoth@350ec41e]" started-at="2025-08-21T13:34:36 IST" name="RegisterNewUser" data-provider="registerData" finished-at="2025-08-21T13:34:57 IST" duration-ms="21428" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Prabal2]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Ghosh]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Gurap]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Kolkata]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[WB]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[712303]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[9123456780]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[987654321]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[Ghosh102]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[prabal@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegisterNewUser -->
+        <test-method signature="Login(java.lang.String,java.lang.String)[pri:2, instance:tests.ParaBankTestingBoth@350ec41e]" started-at="2025-08-21T13:34:58 IST" name="Login" data-provider="logInTestData" finished-at="2025-08-21T13:35:06 IST" duration-ms="8708" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[SaiSundar101]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[sai@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="Login(java.lang.String,java.lang.String)[pri:2, instance:tests.ParaBankTestingBoth@350ec41e]" started-at="2025-08-21T13:35:06 IST" name="Login" data-provider="logInTestData" finished-at="2025-08-21T13:35:14 IST" duration-ms="7714" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Ghosh102]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[prabal@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="Login(java.lang.String,java.lang.String)[pri:2, instance:tests.ParaBankTestingBoth@350ec41e]" started-at="2025-08-21T13:35:14 IST" name="Login" data-provider="logInTestData" finished-at="2025-08-21T13:35:20 IST" duration-ms="6262" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Abhas103]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[abhas@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="Login(java.lang.String,java.lang.String)[pri:2, instance:tests.ParaBankTestingBoth@350ec41e]" started-at="2025-08-21T13:35:20 IST" name="Login" data-provider="logInTestData" finished-at="2025-08-21T13:35:26 IST" duration-ms="5377" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Bhagya104]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[bhagya@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:tests.ParaBankTestingBoth@350ec41e]" started-at="2025-08-21T13:35:26 IST" name="afterClass" finished-at="2025-08-21T13:35:33 IST" duration-ms="7036" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+      </class> <!-- tests.ParaBankTestingBoth -->
+    </test> <!-- Smoke Tests -->
+  </suite> <!-- Suite -->
+</testng-results>
